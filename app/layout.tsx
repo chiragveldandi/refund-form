@@ -1,3 +1,4 @@
+// Redeploy trigger: 2026-12-23. No functional change.
 import type { Metadata } from "next";
 import { Poppins } from "next/font/google";
 import "./globals.css";
