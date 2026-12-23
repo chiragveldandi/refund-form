@@ -95,7 +95,7 @@ export const STEPS: StepConfig[] = [
         name: "transactionId",
         label: "Transaction ID",
         type: "text",
-        placeholder: "TXN123456789",
+        placeholder: "pi_3UH2rpF5nwrLEAFe0V7Z1n2x",
         helperText:
           "You can find your Transaction ID in the payment confirmation email.",
       },
